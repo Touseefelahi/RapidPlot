@@ -9,6 +9,7 @@ Fast plotting for .NET, built for engineering and real-time data. GPU rendered, 
 - **Millions of points, smooth.** A frame costs about the same for 1M or 100M samples (0.7 ms CPU for 100M).
 - **GPU rendering** with OpenGL, and a software fallback when no GPU is available.
 - **Live data** from any thread at millions of samples per second.
+- **3D plots:** lit surfaces with colormaps, million point clouds, thick 3D lines, orbit camera.
 - **Simple API:** `plot.Add.Signal(data)`.
 - **Follows your app's theme**, font and text color.
 - **MVVM friendly:** the plot model has no UI types.
@@ -27,6 +28,10 @@ plot.AutoScale();
 | Scatter, 1M points | Live, 4 x 100k samples/s |
 |---|---|
 | ![Scatter](images/scatter-1m.png) | ![Live](images/live.png) |
+
+| 3D surface | 3D point cloud, 1M points |
+|---|---|
+| ![Surface](images/surface.png) | ![Point cloud](images/pointcloud.png) |
 
 ## Status
 
