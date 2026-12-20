@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Struct PlotColor | RapidPlot </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Struct PlotColor | RapidPlot ">
+      
+      <meta name="description" content="An RGBA color with 8 bits per channel. UI framework independent.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Touseefelahi/rapidplot-src/new/main/apiSpec/new?filename=RapidPlot_PlotColor.md&amp;value=---%0Auid%3A%20RapidPlot.PlotColor%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="RapidPlot">
+            RapidPlot
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="RapidPlot.PlotColor">
+
+
+
+  <h1 id="RapidPlot_PlotColor" data-uid="RapidPlot.PlotColor" class="text-break">
+    <span dir="auto">Struct PlotColor</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="RapidPlot.html">RapidPlot</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>RapidPlot.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>An RGBA color with 8 bits per channel. UI framework independent.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly record struct PlotColor : IEquatable&lt;PlotColor&gt;</code></pre>
+  </div>
+
+
+
+
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.equals">ValueType.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode">ValueType.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="RapidPlot_PlotColor__ctor_" data-uid="RapidPlot.PlotColor.#ctor*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor__ctor_System_Byte_System_Byte_System_Byte_System_Byte_" data-uid="RapidPlot.PlotColor.#ctor(System.Byte,System.Byte,System.Byte,System.Byte)">
+    <span dir="auto">PlotColor(byte, byte, byte, byte)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>An RGBA color with 8 bits per channel. UI framework independent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor(byte R, byte G, byte B, byte A = 255)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>R</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>G</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>B</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>A</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="RapidPlot_PlotColor_A_" data-uid="RapidPlot.PlotColor.A*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_A" data-uid="RapidPlot.PlotColor.A">
+    <span dir="auto">A</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte A { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Af_" data-uid="RapidPlot.PlotColor.Af*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Af" data-uid="RapidPlot.PlotColor.Af">
+    <span dir="auto">Af</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L36"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Af { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_B_" data-uid="RapidPlot.PlotColor.B*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_B" data-uid="RapidPlot.PlotColor.B">
+    <span dir="auto">B</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte B { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Bf_" data-uid="RapidPlot.PlotColor.Bf*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Bf" data-uid="RapidPlot.PlotColor.Bf">
+    <span dir="auto">Bf</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Bf { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Black_" data-uid="RapidPlot.PlotColor.Black*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Black" data-uid="RapidPlot.PlotColor.Black">
+    <span dir="auto">Black</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L9"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotColor Black { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_G_" data-uid="RapidPlot.PlotColor.G*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_G" data-uid="RapidPlot.PlotColor.G">
+    <span dir="auto">G</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte G { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Gf_" data-uid="RapidPlot.PlotColor.Gf*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Gf" data-uid="RapidPlot.PlotColor.Gf">
+    <span dir="auto">Gf</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L34"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Gf { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_R_" data-uid="RapidPlot.PlotColor.R*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_R" data-uid="RapidPlot.PlotColor.R">
+    <span dir="auto">R</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L6"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte R { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Rf_" data-uid="RapidPlot.PlotColor.Rf*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Rf" data-uid="RapidPlot.PlotColor.Rf">
+    <span dir="auto">Rf</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Rf { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Transparent_" data-uid="RapidPlot.PlotColor.Transparent*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Transparent" data-uid="RapidPlot.PlotColor.Transparent">
+    <span dir="auto">Transparent</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L8"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotColor Transparent { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_White_" data-uid="RapidPlot.PlotColor.White*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_White" data-uid="RapidPlot.PlotColor.White">
+    <span dir="auto">White</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L10"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotColor White { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="RapidPlot_PlotColor_FromRgb_" data-uid="RapidPlot.PlotColor.FromRgb*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_FromRgb_System_UInt32_" data-uid="RapidPlot.PlotColor.FromRgb(System.UInt32)">
+    <span dir="auto">FromRgb(uint)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L13"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a color from 0xRRGGBB.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotColor FromRgb(uint rgb)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rgb</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_Parse_" data-uid="RapidPlot.PlotColor.Parse*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_Parse_System_String_" data-uid="RapidPlot.PlotColor.Parse(System.String)">
+    <span dir="auto">Parse(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L16"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Parses &quot;#RGB&quot;, &quot;#RRGGBB&quot; or &quot;#AARRGGBB&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotColor Parse(string hex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>hex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_ToString_" data-uid="RapidPlot.PlotColor.ToString*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_ToString" data-uid="RapidPlot.PlotColor.ToString">
+    <span dir="auto">ToString()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L38"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the fully qualified type name of this instance.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string ToString()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The fully qualified type name.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_WithAlpha_" data-uid="RapidPlot.PlotColor.WithAlpha*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_WithAlpha_System_Byte_" data-uid="RapidPlot.PlotColor.WithAlpha(System.Byte)">
+    <span dir="auto">WithAlpha(byte)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L30"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor WithAlpha(byte a)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>a</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotColor_WithOpacity_" data-uid="RapidPlot.PlotColor.WithOpacity*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotColor_WithOpacity_System_Double_" data-uid="RapidPlot.PlotColor.WithOpacity(System.Double)">
+    <span dir="auto">WithOpacity(double)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/Primitives.cs/#L31"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor WithOpacity(double opacity)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opacity</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright (c) 2026 Touseef Elahi
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

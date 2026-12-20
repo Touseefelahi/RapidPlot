@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class PlotTheme | RapidPlot </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class PlotTheme | RapidPlot ">
+      
+      <meta name="description" content="The colors a plot uses when a style does not set its own. UI hosts can build a theme from the application theme (see PlotView.FollowAppTheme in RapidPlot.Avalonia).">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Touseefelahi/rapidplot-src/new/main/apiSpec/new?filename=RapidPlot_PlotTheme.md&amp;value=---%0Auid%3A%20RapidPlot.PlotTheme%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="RapidPlot">
+            RapidPlot
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="RapidPlot.PlotTheme">
+
+
+
+  <h1 id="RapidPlot_PlotTheme" data-uid="RapidPlot.PlotTheme" class="text-break">
+    <span dir="auto">Class PlotTheme</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L7"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="RapidPlot.html">RapidPlot</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>RapidPlot.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>The colors a plot uses when a style does not set its own. UI hosts can build a theme from the
+application theme (see <code>PlotView.FollowAppTheme</code> in RapidPlot.Avalonia).</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed record PlotTheme : IEquatable&lt;PlotTheme&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">PlotTheme</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="RapidPlot.PlotTheme.html">PlotTheme</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="RapidPlot_PlotTheme_AxisLine_" data-uid="RapidPlot.PlotTheme.AxisLine*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_AxisLine" data-uid="RapidPlot.PlotTheme.AxisLine">
+    <span dir="auto">AxisLine</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L16"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor AxisLine { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Background_" data-uid="RapidPlot.PlotTheme.Background*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Background" data-uid="RapidPlot.PlotTheme.Background">
+    <span dir="auto">Background</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L10"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Background of the whole control. Transparent lets the host background show.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor Background { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Crosshair_" data-uid="RapidPlot.PlotTheme.Crosshair*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Crosshair" data-uid="RapidPlot.PlotTheme.Crosshair">
+    <span dir="auto">Crosshair</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor Crosshair { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Dark_" data-uid="RapidPlot.PlotTheme.Dark*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Dark" data-uid="RapidPlot.PlotTheme.Dark">
+    <span dir="auto">Dark</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L46"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotTheme Dark { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotTheme.html">PlotTheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_DarkPalette_" data-uid="RapidPlot.PlotTheme.DarkPalette*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_DarkPalette" data-uid="RapidPlot.PlotTheme.DarkPalette">
+    <span dir="auto">DarkPalette</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L36"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;PlotColor&gt; DarkPalette { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_DataBackground_" data-uid="RapidPlot.PlotTheme.DataBackground*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_DataBackground" data-uid="RapidPlot.PlotTheme.DataBackground">
+    <span dir="auto">DataBackground</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L13"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Background of the data area.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor DataBackground { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_DefaultPalette_" data-uid="RapidPlot.PlotTheme.DefaultPalette*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_DefaultPalette" data-uid="RapidPlot.PlotTheme.DefaultPalette">
+    <span dir="auto">DefaultPalette</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;PlotColor&gt; DefaultPalette { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_FontFamily_" data-uid="RapidPlot.PlotTheme.FontFamily*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_FontFamily" data-uid="RapidPlot.PlotTheme.FontFamily">
+    <span dir="auto">FontFamily</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L23"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string FontFamily { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Foreground_" data-uid="RapidPlot.PlotTheme.Foreground*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Foreground" data-uid="RapidPlot.PlotTheme.Foreground">
+    <span dir="auto">Foreground</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor Foreground { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Grid_" data-uid="RapidPlot.PlotTheme.Grid*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Grid" data-uid="RapidPlot.PlotTheme.Grid">
+    <span dir="auto">Grid</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L17"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor Grid { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Light_" data-uid="RapidPlot.PlotTheme.Light*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Light" data-uid="RapidPlot.PlotTheme.Light">
+    <span dir="auto">Light</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlotTheme Light { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotTheme.html">PlotTheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Palette_" data-uid="RapidPlot.PlotTheme.Palette*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Palette" data-uid="RapidPlot.PlotTheme.Palette">
+    <span dir="auto">Palette</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L26"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Colors given to new series in order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;PlotColor&gt; Palette { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_Selection_" data-uid="RapidPlot.PlotTheme.Selection*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_Selection" data-uid="RapidPlot.PlotTheme.Selection">
+    <span dir="auto">Selection</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L19"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor Selection { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_SelectionBorder_" data-uid="RapidPlot.PlotTheme.SelectionBorder*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_SelectionBorder" data-uid="RapidPlot.PlotTheme.SelectionBorder">
+    <span dir="auto">SelectionBorder</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L20"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor SelectionBorder { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_TooltipBackground_" data-uid="RapidPlot.PlotTheme.TooltipBackground*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_TooltipBackground" data-uid="RapidPlot.PlotTheme.TooltipBackground">
+    <span dir="auto">TooltipBackground</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor TooltipBackground { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="RapidPlot_PlotTheme_TooltipForeground_" data-uid="RapidPlot.PlotTheme.TooltipForeground*" data-overload></a>
+
+  <h3 id="RapidPlot_PlotTheme_TooltipForeground" data-uid="RapidPlot.PlotTheme.TooltipForeground">
+    <span dir="auto">TooltipForeground</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/Touseefelahi/rapidplot-src/blob/main/src/RapidPlot.Core/PlotTheme.cs/#L22"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlotColor TooltipForeground { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="RapidPlot.PlotColor.html">PlotColor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright (c) 2026 Touseef Elahi
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

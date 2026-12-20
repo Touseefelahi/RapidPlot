@@ -1,0 +1,1237 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "/home/user/rapidplot-src/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Avalonia.Plot3DView.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Avalonia.Plot3DView.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Avalonia.Plot3DView",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Avalonia.Plot3DView.yml\" sourcestartlinenumber=\"1\">Avalonia control that shows a <xref href=\"RapidPlot.ThreeD.Plot3D\" data-throw-if-not-resolved=\"false\"></xref> with OpenGL.\nLeft drag orbits, right drag (or Shift + left) pans, the wheel zooms, double click resets.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Avalonia.PlotRenderMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Avalonia.PlotRenderMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Avalonia.PlotRenderMode",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Avalonia.PlotView.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Avalonia.PlotView.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Avalonia.PlotView",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Avalonia.PlotView.yml\" sourcestartlinenumber=\"1\">Avalonia control that shows a <xref href=\"RapidPlot.Plot\" data-throw-if-not-resolved=\"false\"></xref>. Data is drawn on the GPU with OpenGL;\naxes and text are drawn by Avalonia so they match the application's fonts and theme.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Avalonia.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Avalonia.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Avalonia",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.Axis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.Axis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes.Axis",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Axes.Axis.yml\" sourcestartlinenumber=\"1\">One plot axis: its visible range, ticks, title and style.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.AxisEdge.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.AxisEdge.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes.AxisEdge",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.ITickGenerator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.ITickGenerator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes.ITickGenerator",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Axes.ITickGenerator.yml\" sourcestartlinenumber=\"1\">Creates tick positions and labels for an axis. Replace it to get custom ticks (DateTime, log, ...).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.NumericTickGenerator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.NumericTickGenerator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes.NumericTickGenerator",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Axes.NumericTickGenerator.yml\" sourcestartlinenumber=\"1\">Linear ticks on &quot;nice&quot; steps: 1, 2, 2.5, 5 times a power of ten.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.Tick.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.Tick.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes.Tick",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Axes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Axes.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Axes",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.AxisStyle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.AxisStyle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.AxisStyle",
+      "Summary": "<p sourcefile=\"api/RapidPlot.AxisStyle.yml\" sourcestartlinenumber=\"1\">Colors and sizes for an axis. Null colors are taken from the plot theme.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.CoordinateTransform.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.CoordinateTransform.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.CoordinateTransform",
+      "Summary": "<p sourcefile=\"api/RapidPlot.CoordinateTransform.yml\" sourcestartlinenumber=\"1\">Maps data coordinates to pixels (DIP) and back for one data area.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.ISignalSource.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.ISignalSource.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data.ISignalSource",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Data.ISignalSource.yml\" sourcestartlinenumber=\"1\">Evenly spaced Y samples. X of element i is <code>XOffset + (FirstIndex + i) / SampleRate</code>.\nThis is the fastest data shape: X never has to be stored or searched.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.IXYSource.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.IXYSource.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data.IXYSource",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Data.IXYSource.yml\" sourcestartlinenumber=\"1\">Point data with explicit X and Y.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.SignalSource-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.SignalSource-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data.SignalSource<T>",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Data.SignalSource-1.yml\" sourcestartlinenumber=\"1\">Signal data held in an array of any primitive numeric type (double, float, int, short, ...).\nThe array is used directly, never copied. After changing values call <xref href=\"RapidPlot.Data.SignalSource%601.Invalidate\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.StreamingSignalSource-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.StreamingSignalSource-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data.StreamingSignalSource<T>",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Data.StreamingSignalSource-1.yml\" sourcestartlinenumber=\"1\">Fixed capacity ring buffer for live data. Producers can append from any thread at high rates;\nthe plot reads under a short lock. When full, the oldest samples are dropped.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.XYSource-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.XYSource-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data.XYSource<TX, TY>",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Data.XYSource-2.yml\" sourcestartlinenumber=\"1\">X/Y arrays of any primitive numeric types. Arrays are used directly, never copied.\nAfter changing values call <xref href=\"RapidPlot.Data.XYSource%602.Invalidate\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Data",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.DataRange.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.DataRange.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.DataRange",
+      "Summary": "<p sourcefile=\"api/RapidPlot.DataRange.yml\" sourcestartlinenumber=\"1\">A closed interval [Min, Max] on one axis, in data units.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.GridStyle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.GridStyle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.GridStyle",
+      "Summary": "<p sourcefile=\"api/RapidPlot.GridStyle.yml\" sourcestartlinenumber=\"1\">Grid line options for one axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.InputModifiers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.InputModifiers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction.InputModifiers",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.InteractionOptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.InteractionOptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction.InteractionOptions",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Interaction.InteractionOptions.yml\" sourcestartlinenumber=\"1\">Which mouse and touch interactions are enabled. All are on by default except where noted.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.PlotArea.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.PlotArea.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction.PlotArea",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Interaction.PlotArea.yml\" sourcestartlinenumber=\"1\">Part of the plot under a point.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.PlotInteraction.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.PlotInteraction.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction.PlotInteraction",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Interaction.PlotInteraction.yml\" sourcestartlinenumber=\"1\">UI independent mouse/touch logic: pan, zoom, box zoom, axis drag, crosshair and tooltip hit testing.\nHosts translate their input events into calls on this class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.PointerButton.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.PointerButton.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction.PointerButton",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Interaction.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Interaction.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Interaction",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.LegendOptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.LegendOptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.LegendOptions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.LegendPosition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.LegendPosition.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.LegendPosition",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.LinePattern.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.LinePattern.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.LinePattern",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.LineStyle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.LineStyle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.LineStyle",
+      "Summary": "<p sourcefile=\"api/RapidPlot.LineStyle.yml\" sourcestartlinenumber=\"1\">How a line is drawn.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.LiveOptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.LiveOptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.LiveOptions",
+      "Summary": "<p sourcefile=\"api/RapidPlot.LiveOptions.yml\" sourcestartlinenumber=\"1\">Options for live (streaming) plots.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.MarkerShape.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.MarkerShape.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.MarkerShape",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.MarkerStyle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.MarkerStyle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.MarkerStyle",
+      "Summary": "<p sourcefile=\"api/RapidPlot.MarkerStyle.yml\" sourcestartlinenumber=\"1\">How point markers are drawn.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PixelPoint.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PixelPoint.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PixelPoint",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PixelPoint.yml\" sourcestartlinenumber=\"1\">A point in device independent pixels.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PixelRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PixelRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PixelRect",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PixelRect.yml\" sourcestartlinenumber=\"1\">A rectangle in device independent pixels (DIP), Y pointing down.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Plot.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Plot.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Plot",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Plot.yml\" sourcestartlinenumber=\"1\">The plot model. Has no UI dependency, so it can live in a view model and be shown by\nany host control (Avalonia today, WPF later).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PlotAdd.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PlotAdd.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PlotAdd",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PlotAdd.yml\" sourcestartlinenumber=\"1\">Factory methods behind <code>plot.Add</code>. Each one adds the series to the plot and returns it.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PlotColor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PlotColor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PlotColor",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PlotColor.yml\" sourcestartlinenumber=\"1\">An RGBA color with 8 bits per channel. UI framework independent.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PlotLayout.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PlotLayout.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PlotLayout",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PlotLayout.yml\" sourcestartlinenumber=\"1\">Where everything goes for one frame. Computed by the host before drawing.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PlotObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PlotObject.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PlotObject",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PlotObject.yml\" sourcestartlinenumber=\"1\">Base class for plot model objects. Implements <xref href=\"System.ComponentModel.INotifyPropertyChanged\" data-throw-if-not-resolved=\"false\"></xref> so the model\ncan be bound from MVVM view models, and forwards every change to the owning plot as a render request.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.PlotTheme.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.PlotTheme.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.PlotTheme",
+      "Summary": "<p sourcefile=\"api/RapidPlot.PlotTheme.yml\" sourcestartlinenumber=\"1\">The colors a plot uses when a style does not set its own. UI hosts can build a theme from the\napplication theme (see <code>PlotView.FollowAppTheme</code> in RapidPlot.Avalonia).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.IPlotRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.IPlotRenderer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.IPlotRenderer",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.IPlotRenderer.yml\" sourcestartlinenumber=\"1\">Drawing commands for the data layer. All coordinates are device independent pixels (DIP).\nImplemented by the OpenGL renderer and by a software fallback in each UI host.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.IPointCloud.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.IPointCloud.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.IPointCloud",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.IPointCloud.yml\" sourcestartlinenumber=\"1\">Large point data that a GPU renderer uploads once and keeps in video memory until\n<xref href=\"RapidPlot.Rendering.IPointCloud.Version\" data-throw-if-not-resolved=\"false\"></xref> changes. Coordinates are stored relative to an origin to keep float precision.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.ITextMeasurer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.ITextMeasurer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.ITextMeasurer",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.ITextMeasurer.yml\" sourcestartlinenumber=\"1\">Measures text for layout. Implemented by the UI host.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.OpenGL.Gl3DRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.OpenGL.Gl3DRenderer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.OpenGL.Gl3DRenderer",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.OpenGL.Gl3DRenderer.yml\" sourcestartlinenumber=\"1\">Draws a <xref href=\"RapidPlot.ThreeD.Plot3D\" data-throw-if-not-resolved=\"false\"></xref> with OpenGL. Series geometry is built once and kept in GPU buffers\nuntil the series changes; rotating, panning and zooming only update matrices.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.OpenGL.GlPlotRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.OpenGL.GlPlotRenderer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.OpenGL.GlPlotRenderer",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.OpenGL.GlPlotRenderer.yml\" sourcestartlinenumber=\"1\">GPU implementation of <xref href=\"RapidPlot.Rendering.IPlotRenderer\" data-throw-if-not-resolved=\"false\"></xref> on OpenGL 3.3 core or OpenGL ES 3.0.\nHost independent: any UI framework that can give a GL context and a framebuffer can use it.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.OpenGL.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.OpenGL.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.OpenGL",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.PlotDrawing.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.PlotDrawing.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering.PlotDrawing",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Rendering.PlotDrawing.yml\" sourcestartlinenumber=\"1\">Draws the data layer (data background, grid, series) with any <xref href=\"RapidPlot.Rendering.IPlotRenderer\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Rendering.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Rendering.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Rendering",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.HitResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.HitResult.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.HitResult",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.HitResult.yml\" sourcestartlinenumber=\"1\">Result of a hit test: the data point nearest to the pointer.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.PlotSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.PlotSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.PlotSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.PlotSeries.yml\" sourcestartlinenumber=\"1\">Base class of everything drawn in the data area.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.RenderContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.RenderContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.RenderContext",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.RenderContext.yml\" sourcestartlinenumber=\"1\">Everything a series needs to draw itself for one frame.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.ScatterSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.ScatterSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.ScatterSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.ScatterSeries.yml\" sourcestartlinenumber=\"1\">X/Y points drawn as markers, a line, or both. Large point sets are uploaded to the GPU once and\ntransformed there, so pan and zoom do not touch the data. Sorted X data is decimated like a signal.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.SignalSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.SignalSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.SignalSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.SignalSeries.yml\" sourcestartlinenumber=\"1\">Evenly spaced samples (time series, sensor channels). The fastest series type: rendering cost depends\non the number of pixel columns, not on the number of samples, thanks to min/max decimation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.StreamSeries-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.StreamSeries-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series.StreamSeries<T>",
+      "Summary": "<p sourcefile=\"api/RapidPlot.Series.StreamSeries-1.yml\" sourcestartlinenumber=\"1\">A signal series backed by a ring buffer for live data. Append from any thread.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.Series.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.Series.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.Series",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Axis3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Axis3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Axis3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Axis3D.yml\" sourcestartlinenumber=\"1\">One axis of a 3D plot.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Bounds3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Bounds3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Bounds3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Bounds3D.yml\" sourcestartlinenumber=\"1\">Axis aligned bounds in data units.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Camera3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Camera3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Camera3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Camera3D.yml\" sourcestartlinenumber=\"1\">Orbit camera around a target point in normalized box space (the data box spans about -1..1).\nZ is up. Angles are in degrees.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Colormap.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Colormap.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Colormap",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Colormap.yml\" sourcestartlinenumber=\"1\">A 256 entry color lookup table used to color values (for example surface height).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Hit3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Hit3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Hit3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Hit3D.yml\" sourcestartlinenumber=\"1\">A point under the pointer in a 3D plot.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Label3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Label3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Label3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Label3D.yml\" sourcestartlinenumber=\"1\">A tick label or title placed on screen for one frame.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Line3DSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Line3DSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Line3DSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Line3DSeries.yml\" sourcestartlinenumber=\"1\">A connected 3D line (trajectories, attractors, paths).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Plot3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Plot3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Plot3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Plot3D.yml\" sourcestartlinenumber=\"1\">3D plot model: surfaces, point clouds and lines inside an axis box with an orbit camera.\nLike <xref href=\"RapidPlot.Plot\" data-throw-if-not-resolved=\"false\"></xref> it has no UI types and can live in a view model.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Plot3DAdd.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Plot3DAdd.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Plot3DAdd",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Plot3DAdd.yml\" sourcestartlinenumber=\"1\">Factory methods behind <code>plot3D.Add</code>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Plot3DInteraction.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Plot3DInteraction.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Plot3DInteraction",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Plot3DInteraction.yml\" sourcestartlinenumber=\"1\">UI independent 3D mouse logic. Left drag: orbit. Right or middle drag: pan. Wheel: zoom.\nDouble click: reset view. Hover: nearest point tooltip.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.PlotSeries3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.PlotSeries3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.PlotSeries3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.PlotSeries3D.yml\" sourcestartlinenumber=\"1\">Base class of 3D series.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Scatter3DSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Scatter3DSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Scatter3DSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Scatter3DSeries.yml\" sourcestartlinenumber=\"1\">3D points. Colored by one color or by Z through a colormap. Millions of points are fine.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.Scene3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.Scene3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.Scene3D",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.Scene3D.yml\" sourcestartlinenumber=\"1\">Everything needed to draw one 3D frame: matrices, box lines and screen label positions.\nBox space: the data box spans <code>-BoxAspect .. +BoxAspect</code> on each axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.SurfaceSeries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.SurfaceSeries.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD.SurfaceSeries",
+      "Summary": "<p sourcefile=\"api/RapidPlot.ThreeD.SurfaceSeries.yml\" sourcestartlinenumber=\"1\">A surface z = f(x, y) on a rectangular grid, colored by height with a colormap and lit.\nZ is stored row by row: <code>Z[iy * XCount + ix]</code>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.ThreeD.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.ThreeD.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot.ThreeD",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/RapidPlot.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/RapidPlot.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "RapidPlot",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/3d.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/3d.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/interactions.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/interactions.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/live-data.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/live-data.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/performance.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/performance.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/plot-types.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/plot-types.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/styling.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/styling.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/dark.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/dark.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/live.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/live.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/lorenz.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/lorenz.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/pointcloud.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/pointcloud.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/scatter-1m.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/scatter-1m.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/signal-1m.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/signal-1m.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/surface.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/surface.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/terrain.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/terrain.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/tooltip.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/tooltip.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
