@@ -11,7 +11,7 @@ Fast plotting for .NET, built for engineering and real-time data. GPU rendered, 
 - **Live data** from any thread at millions of samples per second.
 - **3D plots:** lit surfaces with colormaps, million point clouds, thick 3D lines, orbit camera.
 - **Simple API:** `plot.Add.Signal(data)`.
-- **Follows your app's theme**, font and text color.
+- **Follows your app's theme**, font and text color. Works with any Avalonia theme (Fluent, Actipro and others).
 - **MVVM friendly:** the plot model has no UI types.
 - **All the interactions:** pan, zoom, box zoom, axis drag, pinch, crosshair, tooltips.
 
